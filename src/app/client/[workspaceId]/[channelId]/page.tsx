@@ -363,10 +363,10 @@ const Channel = ({ params }: ChannelProps) => {
         </div>
       </div>
       {/* Chat */}
-      <div className="relative flex flex-col w-full h-full flex-1 overflow-hidden ">
+      <div className="relative flex min-h-0 w-full flex-1 flex-col overflow-hidden">
         {/* Body */}
-        <div className="relative flex-1">
-          <div className="absolute -top-2 bottom-0 flex w-full overflow-hidden">
+        <div className="relative min-h-0 flex-1">
+          <div className="absolute inset-0 flex w-full overflow-hidden">
             <div
               style={{
                 width: pageWidth > 0 ? pageWidth : '100%',

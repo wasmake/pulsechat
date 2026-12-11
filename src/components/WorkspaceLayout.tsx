@@ -36,14 +36,16 @@ const WorkspaceLayout = ({ children }: WorkspaceLayoutProps) => {
     <div
       ref={layoutRef}
       className={clsx(
-        'relative flex min-w-0 overflow-hidden',
+        'relative flex h-full min-h-0 min-w-0 overflow-hidden',
         loading ? 'border-transparent' : 'border-[#27272a]'
       )}
     >
       {/* Sidebar */}
       <Sidebar layoutWidth={layoutWidth} />
       {layoutWidth > 0 && (
-        <div className="min-w-0 grow bg-[#0f0f12]">{children}</div>
+        <div className="h-full min-h-0 min-w-0 grow bg-[#0f0f12]">
+          {children}
+        </div>
       )}
     </div>
   );

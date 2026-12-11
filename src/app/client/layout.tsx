@@ -356,7 +356,7 @@ const Layout = ({ children }: LayoutProps) => {
 
   if (!chatClient || !videoClient || !user)
     return (
-      <div className="client flex h-screen w-screen flex-col bg-[#09090b] font-lato"></div>
+      <div className="client mobile-safe-shell flex w-screen flex-col bg-[#09090b] font-lato"></div>
     );
 
   return (
@@ -387,9 +387,9 @@ const Layout = ({ children }: LayoutProps) => {
     >
       <Chat client={chatClient}>
         <StreamVideo client={videoClient}>
-          <div className="client flex h-screen w-screen flex-col bg-[#09090b] font-lato text-[#fafafa]">
+          <div className="client mobile-safe-shell flex w-screen flex-col bg-[#09090b] font-lato text-[#fafafa]">
             {/* Toolbar */}
-            <div className="relative flex h-14 w-full items-center justify-between border-b border-[#27272a] bg-[#09090b] pr-2">
+            <div className="relative flex h-14 w-full shrink-0 items-center justify-between border-b border-[#27272a] bg-[#09090b] pr-2">
               <div className="mr-auto flex h-14 w-16 flex-none items-center justify-center">
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#fafafa] text-[#09090b]">
                   <svg
@@ -436,7 +436,7 @@ const Layout = ({ children }: LayoutProps) => {
               )}
             </div>
             {/* Main */}
-            <div className="grid h-[calc(100svh-56px)] w-screen grid-cols-[64px_auto]">
+            <div className="grid min-h-0 w-full flex-1 grid-cols-[64px_minmax(0,1fr)]">
               {/* Rail */}
               <div className="relative z-[1000] flex w-16 flex-col items-center gap-3 border-r border-[#27272a] bg-[#09090b] pt-3">
                 {!loading && (

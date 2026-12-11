@@ -33,7 +33,7 @@ const ProfileView = ({
         : 'Status unavailable';
 
   return (
-    <aside className="fixed bottom-0 right-0 top-14 z-[8000] flex w-[min(360px,100vw)] flex-col overflow-hidden border-l border-[#27272a] bg-[#0f0f12] text-[#fafafa] shadow-2xl">
+    <aside className="safe-profile-panel fixed z-[8000] flex flex-col overflow-hidden border-l border-[#27272a] bg-[#0f0f12] text-[#fafafa] shadow-2xl">
       <header className="flex h-14 shrink-0 items-center justify-between border-b border-[#27272a] px-5">
         <div>
           <h2 className="font-outfit text-base font-semibold">Profile</h2>

@@ -22,7 +22,7 @@ const Modal = ({
   return (
     <div
       role="presentation"
-      className={`z-[9999] fixed left-0 top-0 flex h-full min-h-screen w-full items-center justify-center bg-[#0009] px-4 py-5 ${
+      className={`safe-modal-overlay z-[9999] fixed inset-0 flex w-full items-center justify-center bg-[#0009] ${
         open ? 'block' : 'hidden'
       }`}
     >
@@ -31,7 +31,7 @@ const Modal = ({
         role="dialog"
         aria-modal="true"
         aria-label={title || 'Dialog'}
-        className={`flex max-h-[90vh] w-full flex-col overflow-y-auto rounded-xl border border-[#27272a] bg-[#0f0f12] px-5 py-5 text-[#fafafa] shadow-2xl sm:px-6 ${size === 'wide' ? 'max-w-[920px]' : 'max-w-[580px]'}`}
+        className={`flex max-h-[calc(100dvh-env(safe-area-inset-top)-env(safe-area-inset-bottom)-2rem)] w-full flex-col overflow-y-auto rounded-xl border border-[#27272a] bg-[#0f0f12] px-5 py-5 text-[#fafafa] shadow-2xl sm:max-h-[90dvh] sm:px-6 ${size === 'wide' ? 'max-w-[920px]' : 'max-w-[580px]'}`}
       >
         {title && (
           <div className="pb-[18px] flex items-center justify-between">
